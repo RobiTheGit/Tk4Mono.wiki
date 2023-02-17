@@ -9,3 +9,5 @@ The program requires you to press the "Open File" button
 The flags can be typed in with things such as `--aot`
 
 You can also compile the program if you wish
+
+Newer versions have the option for custom scripts, just don't put mono in the text
